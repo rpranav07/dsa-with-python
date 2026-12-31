@@ -59,7 +59,7 @@ Each topic folder contains smaller folders organised around problem-solving patt
 
 - [LeetCode](https://leetcode.com/)
 - [GeeksforGeeks](https://www.geeksforgeeks.org/)
-- Rising Brains DSA Pattern Sheet
+- [Rising Brains DSA Pattern Sheet](https://risingbrain.org/sheet)
 - [NeetCode 150](https://neetcode.io/practice)
 - [Striver A2Z DSA Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/)
 
